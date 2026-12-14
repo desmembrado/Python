@@ -7,8 +7,8 @@ def heartb(k):
     math.cos(2*k)-2*\
     math.cos(3*k)-\
     math.cos(4*k)
-setup(1200, 800)        # <- NUEVO: tamaño de la ventana
-screensize(1200, 800)   # <- NUEVO: tamaño del lienzo
+setup(1200, 800)        
+screensize(1200, 800)   
 speed(90000)
 bgcolor('black')    
 for i in range (9000):
